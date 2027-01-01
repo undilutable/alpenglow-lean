@@ -1,0 +1,5 @@
+name = "alpenglow-lean"
+defaultTargets = ["Alpenglow"]
+
+[[lean_lib]]
+name = "Alpenglow"
